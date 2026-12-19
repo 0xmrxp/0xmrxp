@@ -4,7 +4,7 @@
 
 **Independent Developer & Product Builder**
 
-Three.js 3D configurators · Next.js SaaS MVPs · WebGL
+Interactive 3D commerce tools · Production-ready MVPs · Interactive landing pages
 
 [![GitHub](https://img.shields.io/badge/GitHub-0xmrxp-181717?logo=github)](https://github.com/0xmrxp)
 [![Upwork](https://img.shields.io/badge/Upwork-Hire%20me-6FDA44?logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01fb9364d1274f519e)
@@ -18,8 +18,9 @@ Indonesia · UTC+7 · Async-first, written communication
 
 ## About
 
-I build interactive products end to end: 3D product experiences in the browser,
-SaaS dashboards and MVPs, and simulation software with custom physics.
+I build interactive products end to end: 3D commerce tools in the browser,
+production-ready web MVPs, interactive landing pages, and simulation software
+with custom physics.
 Independent developer since 2023, currently completing a Bachelor's degree in
 Informatics Engineering at STMIK IM (expected 2027).
 
@@ -29,10 +30,14 @@ leave alone.
 
 ## What I build
 
-- **3D product viewers and configurators** with Three.js and WebGL: label and
-  packaging mockups, material and color variants, export-ready renders.
-- **SaaS MVPs and dashboards** with Next.js, TypeScript, and Supabase: auth,
-  data models, admin panels, and reporting that a small team can actually run.
+- **Interactive 3D commerce tools** with Three.js and WebGL: product
+  configurators, label and packaging mockups, material and color variants,
+  and export-ready renders for brands and agencies.
+- **Production-ready MVPs** with Next.js, TypeScript, and Supabase: rescuing
+  and hardening AI-built prototypes with auth, data models, admin panels,
+  tests, and deployment that a small team can actually run.
+- **Interactive landing pages** with React, TypeScript, and restrained motion:
+  responsive layout, accessible interaction, and typography-led design.
 - **Simulation and games**: custom node-beam soft-body physics, vehicle
   simulation, and map editors on web and Android.
 - **Security research and tooling**: Solidity security primitives and
@@ -42,6 +47,7 @@ leave alone.
 
 | Project | What it is | Stack |
 |---|---|---|
+| [MAXWISS](https://github.com/0xmrxp/maxwiss) | Minimalist interactive landing page template built around Swiss typography, a strict grid, black type on white, responsive layout, accessible interaction, and restrained motion. [Live demo](https://0xmrxp.github.io/maxwiss/) | React, TypeScript, Vite, Tailwind CSS, Motion |
 | [SAELOR 3D Mockup](https://saelor-mockup.vercel.app) | Browser-based perfume bottle mockup tool. Apply label artwork to a 3D bottle and export marketplace-ready images, built from scratch. | Three.js, WebGL, Vercel |
 | TabrakLab | Android soft-body crash game with a custom node-beam physics solver, deformable vehicles, 6 maps, and a crumpling cabin view. In active development. | JavaScript, WebGL, Android |
 | UrSims | Web-based 3D vehicle simulator and map editor with user asset import and video recording. In active development. | TanStack Start, React Three Fiber, Rapier |
@@ -86,8 +92,9 @@ leave alone.
 
 ## Working with me
 
-- Open to freelance, one-off projects: 3D configurators, product viewers,
-  and Next.js + Supabase MVPs.
+- Open to freelance, one-off projects: 3D commerce configurators and mockup
+  tools, AI-built MVP rescue and production hardening, interactive landing
+  pages, and white-label overflow support for agencies.
 - Async-first. I communicate in writing, share progress early, and keep
   decisions documented.
 - Based in Indonesia (UTC+7), working with clients worldwide.
